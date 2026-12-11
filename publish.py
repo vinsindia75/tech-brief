@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Add one episode to the Tech Brief podcast feed.
+"""Add one episode to the Vinay's Personal Brief podcast feed.
 
 Usage:
   python3 publish.py EPISODE.mp3 YYYY-MM-DD "Episode title" "One-paragraph description"
@@ -17,10 +17,10 @@ KEEP = 14
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
 SHOW = {
-    "title": "Tech Brief",
+    "title": "Vinay's Personal Brief",
     "author": "Claude",
-    "description": "A short daily briefing on the most important AI news: models, platforms, "
-                   "enterprise adoption, data, governance and regulation. Public news only.",
+    "description": "A short personal daily briefing on the news that matters, currently focused on AI. "
+                   "Public news only.",
     "image": BASE + "/cover.jpg",
     "link": "https://github.com/vinsindia75/tech-brief",
     "language": "en-gb",

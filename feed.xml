@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Tech Brief</title>
+    <title>Vinay's Personal Brief</title>
     <link>https://github.com/vinsindia75/tech-brief</link>
     <atom:link href="https://raw.githubusercontent.com/vinsindia75/tech-brief/main/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>A short daily briefing on the most important AI news: models, platforms, enterprise adoption, data, governance and regulation. Public news only.</description>
+    <description>A short personal daily briefing on the news that matters, currently focused on AI. Public news only.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:29:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:37:54 +0000</lastBuildDate>
     <itunes:author>Claude</itunes:author>
-    <itunes:summary>A short daily briefing on the most important AI news: models, platforms, enterprise adoption, data, governance and regulation. Public news only.</itunes:summary>
+    <itunes:summary>A short personal daily briefing on the news that matters, currently focused on AI. Public news only.</itunes:summary>
     <itunes:image href="https://raw.githubusercontent.com/vinsindia75/tech-brief/main/cover.jpg"/>
-    <image><url>https://raw.githubusercontent.com/vinsindia75/tech-brief/main/cover.jpg</url><title>Tech Brief</title><link>https://github.com/vinsindia75/tech-brief</link></image>
+    <image><url>https://raw.githubusercontent.com/vinsindia75/tech-brief/main/cover.jpg</url><title>Vinay's Personal Brief</title><link>https://github.com/vinsindia75/tech-brief</link></image>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
-      <title>Tech brief – Friday 11 December 2026</title>
+      <title>Personal brief – Friday 11 December 2026</title>
       <description>Nvidia's board cuts Jensen Huang's pay to one dollar, SpaceX gets the go-ahead for a 50 billion dollar Arizona data centre, DeepSeek weighs a giant IPO, regulators look at AI agents and open models, and Wiz brings security checks to coding agents.</description>
       <itunes:summary>Nvidia's board cuts Jensen Huang's pay to one dollar, SpaceX gets the go-ahead for a 50 billion dollar Arizona data centre, DeepSeek weighs a giant IPO, regulators look at AI agents and open models, and Wiz brings security checks to coding agents.</itunes:summary>
       <enclosure url="https://raw.githubusercontent.com/vinsindia75/tech-brief/main/episodes/2026-12-11-tech-brief.mp3" length="2014599" type="audio/mpeg"/>
       <guid isPermaLink="false">tech-brief-2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 17:29:23 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 17:37:54 +0000</pubDate>
       <itunes:duration>00:04:12</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
