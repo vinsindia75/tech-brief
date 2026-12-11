@@ -19,8 +19,8 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SHOW = {
     "title": "Tech Brief",
     "author": "Claude",
-    "description": "A short daily briefing on the most important AI and technology news, "
-                   "with a focus on what matters to software engineers. Public news only.",
+    "description": "A short daily briefing on the most important AI news: models, platforms, "
+                   "enterprise adoption, data, governance and regulation. Public news only.",
     "image": BASE + "/cover.jpg",
     "link": "https://github.com/vinsindia75/tech-brief",
     "language": "en-gb",
@@ -44,7 +44,8 @@ def main():
     name = f"{date}-tech-brief.mp3"
     os.makedirs(os.path.join(ROOT, "episodes"), exist_ok=True)
     dst = os.path.join(ROOT, "episodes", name)
-    shutil.copyfile(src, dst)
+    if os.path.abspath(src) != os.path.abspath(dst):
+        shutil.copyfile(src, dst)
 
     db_path = os.path.join(ROOT, "episodes.json")
     eps = json.load(open(db_path)) if os.path.exists(db_path) else []
