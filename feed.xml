@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/vinsindia75/tech-brief/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A short personal daily briefing on the news that matters, currently focused on AI. Public news only.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:57:46 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:07:02 +0000</lastBuildDate>
     <itunes:author>Claude</itunes:author>
     <itunes:summary>A short personal daily briefing on the news that matters, currently focused on AI. Public news only.</itunes:summary>
     <itunes:image href="https://raw.githubusercontent.com/vinsindia75/tech-brief/main/cover-v2.jpg"/>
@@ -19,10 +19,10 @@
       <title>Personal brief – Friday 11 December 2026</title>
       <description>Nvidia's board cuts Jensen Huang's pay to one dollar, SpaceX gets the go-ahead for a 50 billion dollar Arizona data centre, DeepSeek weighs a giant IPO, regulators look at AI agents and open models, and Wiz brings security checks to coding agents.</description>
       <itunes:summary>Nvidia's board cuts Jensen Huang's pay to one dollar, SpaceX gets the go-ahead for a 50 billion dollar Arizona data centre, DeepSeek weighs a giant IPO, regulators look at AI agents and open models, and Wiz brings security checks to coding agents.</itunes:summary>
-      <enclosure url="https://raw.githubusercontent.com/vinsindia75/tech-brief/main/episodes/2026-12-11-tech-brief.mp3" length="2014599" type="audio/mpeg"/>
-      <guid isPermaLink="false">tech-brief-2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 17:57:46 +0000</pubDate>
-      <itunes:duration>00:04:12</itunes:duration>
+      <enclosure url="https://raw.githubusercontent.com/vinsindia75/tech-brief/main/episodes/2026-12-11-personal-brief.mp3" length="2028247" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-11-personal-brief</guid>
+      <pubDate>Fri, 11 Dec 2026 18:07:02 +0000</pubDate>
+      <itunes:duration>00:04:13</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>

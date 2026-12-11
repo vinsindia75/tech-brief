@@ -41,7 +41,7 @@ def hms(sec):
 def main():
     src, date, title, desc = sys.argv[1:5]
     datetime.strptime(date, "%Y-%m-%d")  # validate
-    name = f"{date}-tech-brief.mp3"
+    name = f"{date}-personal-brief.mp3"
     os.makedirs(os.path.join(ROOT, "episodes"), exist_ok=True)
     dst = os.path.join(ROOT, "episodes", name)
     if os.path.abspath(src) != os.path.abspath(dst):
@@ -76,7 +76,7 @@ def main():
       <description>{escape(e['description'])}</description>
       <itunes:summary>{escape(e['description'])}</itunes:summary>
       <enclosure url="{url}" length="{e['bytes']}" type="audio/mpeg"/>
-      <guid isPermaLink="false">tech-brief-{e['date']}</guid>
+      <guid isPermaLink="false">{e["file"][:-4]}</guid>
       <pubDate>{e['published']}</pubDate>
       <itunes:duration>{hms(e['seconds'])}</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
