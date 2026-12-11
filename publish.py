@@ -21,7 +21,7 @@ SHOW = {
     "author": "Claude",
     "description": "A short personal daily briefing on the news that matters, currently focused on AI. "
                    "Public news only.",
-    "image": BASE + "/cover.jpg",
+    "image": BASE + "/cover-v2.jpg",
     "link": "https://github.com/vinsindia75/tech-brief",
     "language": "en-gb",
 }
