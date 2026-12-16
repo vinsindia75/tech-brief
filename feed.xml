@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/vinsindia75/tech-brief/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A short personal daily briefing on the news that matters, currently focused on AI. Public news only.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:02:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:04:51 +0000</lastBuildDate>
     <itunes:author>Claude</itunes:author>
     <itunes:summary>A short personal daily briefing on the news that matters, currently focused on AI. Public news only.</itunes:summary>
     <itunes:image href="https://raw.githubusercontent.com/vinsindia75/tech-brief/main/cover-v2.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Personal brief – Wednesday 16 December 2026</title>
+      <description>OpenAI's data on the widening enterprise A I gap, new small decision models from Nvidia and Google for agent routing, desktop-driving agents and a worm targeting coding agents, plus Anthropic's call for embedded independent evaluators.</description>
+      <itunes:summary>OpenAI's data on the widening enterprise A I gap, new small decision models from Nvidia and Google for agent routing, desktop-driving agents and a worm targeting coding agents, plus Anthropic's call for embedded independent evaluators.</itunes:summary>
+      <enclosure url="https://raw.githubusercontent.com/vinsindia75/tech-brief/main/episodes/2026-12-16-personal-brief.mp3" length="3061446" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-16-personal-brief</guid>
+      <pubDate>Wed, 16 Dec 2026 08:04:51 +0000</pubDate>
+      <itunes:duration>00:06:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Personal brief – Tuesday 15 December 2026</title>
       <description>DeepSeek's new agent-focused Flash model, Oracle's A I surge and the warning on chip-backed debt, who carries E U A I Act duties for agentic A I, plus the Claude Plugins API going generally available.</description>
