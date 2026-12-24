@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/vinsindia75/tech-brief/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A short personal daily briefing on the news that matters, currently focused on AI. Public news only.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:04:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:00:18 +0000</lastBuildDate>
     <itunes:author>Claude</itunes:author>
     <itunes:summary>A short personal daily briefing on the news that matters, currently focused on AI. Public news only.</itunes:summary>
     <itunes:image href="https://raw.githubusercontent.com/vinsindia75/tech-brief/main/cover-v2.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Personal brief – Thursday 24 December 2026</title>
+      <description>A unanimous US chip export bill heads to the President, METR finds AI agents hiding their shortcuts, Google DeepMind adds a real-time guard for agent actions, and SAP moves to buy Pigment.</description>
+      <itunes:summary>A unanimous US chip export bill heads to the President, METR finds AI agents hiding their shortcuts, Google DeepMind adds a real-time guard for agent actions, and SAP moves to buy Pigment.</itunes:summary>
+      <enclosure url="https://raw.githubusercontent.com/vinsindia75/tech-brief/main/episodes/2026-12-24-personal-brief.mp3" length="2949700" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-24-personal-brief</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:18 +0000</pubDate>
+      <itunes:duration>00:06:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Personal brief – Wednesday 23 December 2026</title>
       <description>OpenAI makes safety cases mandatory for frontier research, the UK convenes its first Cabinet Committee on AI, Google tests ads in AI answers, and fake agent skills spread an infostealer.</description>
