@@ -6,7 +6,7 @@
     <atom:link href="https://raw.githubusercontent.com/vinsindia75/tech-brief/main/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A short personal daily briefing on the news that matters, currently focused on AI. Public news only.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 30 Dec 2026 08:02:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:03:01 +0000</lastBuildDate>
     <itunes:author>Claude</itunes:author>
     <itunes:summary>A short personal daily briefing on the news that matters, currently focused on AI. Public news only.</itunes:summary>
     <itunes:image href="https://raw.githubusercontent.com/vinsindia75/tech-brief/main/cover-v2.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Personal brief – Thursday 31 December 2026</title>
+      <description>A Gemini 4 code breach at Google, reported 30-day data retention for Claude Opus 5.6, Oracle's $16bn debt deal for OpenAI chips, and the UK FCA's warning on AI agents and bank logins.</description>
+      <itunes:summary>A Gemini 4 code breach at Google, reported 30-day data retention for Claude Opus 5.6, Oracle's $16bn debt deal for OpenAI chips, and the UK FCA's warning on AI agents and bank logins.</itunes:summary>
+      <enclosure url="https://raw.githubusercontent.com/vinsindia75/tech-brief/main/episodes/2026-12-31-personal-brief.mp3" length="3137860" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-31-personal-brief</guid>
+      <pubDate>Thu, 31 Dec 2026 08:03:01 +0000</pubDate>
+      <itunes:duration>00:06:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Personal brief – Wednesday 30 December 2026</title>
       <description>Gemini 4 code stolen from a Google test environment, Anthropic pulls a hidden device scan from Claude Desktop, OpenAI's agents arrive on AWS Bedrock, and a new US chip export law.</description>
