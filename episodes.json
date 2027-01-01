@@ -1,5 +1,14 @@
 [
   {
+    "file": "2027-01-01-personal-brief.mp3",
+    "date": "2027-01-01",
+    "title": "Personal brief \u2013 Friday 1 January 2027",
+    "description": "A US AI chip export law takes effect, Gemini code theft and attempted intrusions at Anthropic, cryptography flagged by AI-lab discoveries, and Microsoft's Maia chips taking on Copilot.",
+    "bytes": 3230204,
+    "seconds": 404,
+    "published": "Fri, 01 Jan 2027 08:03:01 +0000"
+  },
+  {
     "file": "2026-12-31-personal-brief.mp3",
     "date": "2026-12-31",
     "title": "Personal brief \u2013 Thursday 31 December 2026",
@@ -115,14 +124,5 @@
     "bytes": 2869058,
     "seconds": 359,
     "published": "Tue, 15 Dec 2026 08:02:17 +0000"
-  },
-  {
-    "file": "2026-12-11-personal-brief.mp3",
-    "date": "2026-12-11",
-    "title": "Personal brief \u2013 Friday 11 December 2026",
-    "description": "Nvidia's board cuts Jensen Huang's pay to one dollar, SpaceX gets the go-ahead for a 50 billion dollar Arizona data centre, DeepSeek weighs a giant IPO, regulators look at AI agents and open models, and Wiz brings security checks to coding agents.",
-    "bytes": 2028247,
-    "seconds": 253,
-    "published": "Fri, 11 Dec 2026 18:07:02 +0000"
   }
 ]
